@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.html
+!examples/*.html
+*_decoded.csv
